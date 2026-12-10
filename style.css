@@ -1,0 +1,435 @@
+/* ==================================================
+   1. CONFIGURAÇÕES GERAIS
+   ================================================== */
+
+/* Remove margens e espaçamentos padrões do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define a aparência geral da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3edfa;
+    color: #40364b;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+
+/* ==================================================
+   2. FOLHA PRINCIPAL DO CURRÍCULO
+   ================================================== */
+
+/* Centraliza o currículo e cria o efeito de folha */
+.curriculo {
+    max-width: 950px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(91, 55, 125, 0.15);
+}
+
+
+/* ==================================================
+   3. CABEÇALHO
+   ================================================== */
+
+/* Organiza foto, informações e detalhe decorativo */
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 40px;
+    background: linear-gradient(135deg, #d9c5f2, #eee4fa);
+    border-bottom: 4px solid #b99bdc;
+}
+
+/* Impede que a área da foto encolha */
+.foto {
+    flex-shrink: 0;
+}
+
+/* Deixa a foto redonda e ajustada */
+.foto img {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(80, 50, 110, 0.18);
+}
+
+/* Faz as informações ocuparem o espaço disponível */
+.informacoes {
+    flex: 1;
+}
+
+/* Estiliza o nome */
+.informacoes h1 {
+    font-size: 34px;
+    color: #563879;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+/* Organiza os contatos em coluna */
+.contato {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Estiliza os textos de contato */
+.contato p {
+    font-size: 14px;
+    color: #554866;
+}
+
+/* Estiliza os links de contato */
+.contato a {
+    color: #65438c;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Destaca os links ao passar o mouse */
+.contato a:hover {
+    color: #9b65c9;
+    text-decoration: underline;
+}
+
+/* Detalhe decorativo com símbolos de programação */
+.ilustracao {
+    font-size: 55px;
+    font-weight: bold;
+    color: #ffffff;
+    opacity: 0.75;
+    padding: 15px;
+}
+
+
+/* ==================================================
+   4. SEÇÕES DO CURRÍCULO
+   ================================================== */
+
+/* Define o espaço e a divisão entre as seções */
+.secao {
+    padding: 28px 40px;
+    border-bottom: 1px solid #eee5f5;
+}
+
+/* Estiliza os títulos das seções */
+.secao h2 {
+    display: inline-block;
+    color: #65438c;
+    font-size: 19px;
+    margin-bottom: 18px;
+    padding: 7px 16px;
+    background: #f0e7fa;
+    border-radius: 20px;
+}
+
+/* Organiza as listas */
+.secao ul {
+    padding-left: 25px;
+}
+
+/* Define o espaço entre os itens */
+.secao li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #51465d;
+}
+
+/* Estiliza os parágrafos */
+.secao p {
+    font-size: 15px;
+    color: #51465d;
+}
+
+
+/* ==================================================
+   5. CONHECIMENTOS TÉCNICOS
+   ================================================== */
+
+/* Divide os conhecimentos em duas colunas */
+.conhecimentos {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+/* Define o espaço da descrição */
+.conhecimentos ul {
+    flex: 1;
+}
+
+/* Cria uma coluna separada para a descrição */
+.descricao-tecnica {
+    flex: 1;
+    padding-left: 25px;
+    border-left: 3px solid #d9c5f2;
+}
+
+
+/* ==================================================
+   6. DESTAQUE DE EXCEL E PLANILHAS
+   ================================================== */
+
+/* Cria um cartão lilás para destacar o conhecimento em Excel */
+.excel-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f7f1fc, #eee4fa);
+    border: 1px solid #dfcef1;
+    border-left: 5px solid #8b65b5;
+    border-radius: 12px;
+}
+
+/* Cria um pequeno símbolo visual para o Excel */
+.excel-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: #65438c;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Organiza o título e a descrição do cartão */
+.excel-conteudo h3 {
+    color: #563879;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.excel-conteudo p {
+    color: #51465d;
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   7. PROJETOS E EXPERIÊNCIA PRÁTICA
+   ================================================== */
+
+/* Cria um cartão para apresentar o projeto */
+.projeto {
+    background: #faf7fd;
+    border: 1px solid #e6d8f5;
+    border-left: 5px solid #a77bcf;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+/* Adiciona um efeito discreto ao passar o mouse */
+.projeto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(91, 55, 125, 0.10);
+}
+
+/* Estiliza o nome do projeto */
+.projeto h3 {
+    display: inline-block;
+    color: #563879;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+/* Etiqueta que indica a situação do projeto */
+.status {
+    display: inline-block;
+    background: #e6d9f4;
+    color: #65438c;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* Espaçamento da descrição do projeto */
+.projeto p {
+    margin: 12px 0;
+}
+
+/* Estiliza o link do projeto */
+.link-projeto {
+    color: #7549a0;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Destaca o link ao passar o mouse */
+.link-projeto:hover {
+    color: #a36dce;
+    text-decoration: underline;
+}
+
+
+/* ==================================================
+   8. SEÇÃO FINAL DE CONTATO
+   ================================================== */
+
+/* Destaca a área de contato */
+.contato-final {
+    text-align: center;
+    padding: 35px 20px;
+    background: #f8f3fc;
+}
+
+/* Estiliza o título final */
+.contato-final h2 {
+    color: #563879;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+/* Estiliza o texto final */
+.contato-final p {
+    color: #62566e;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Cria o botão de contato pelo WhatsApp */
+.botao-whatsapp {
+    display: inline-block;
+    background: #25a66a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Muda a aparência do botão ao passar o mouse */
+.botao-whatsapp:hover {
+    background: #198653;
+    transform: scale(1.04);
+}
+
+
+/* ==================================================
+   9. RODAPÉ
+   ================================================== */
+
+/* Cria o rodapé em tons de lilás */
+.rodape {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #d9c5f2, #c5a9e8);
+}
+
+/* Estiliza a frase do rodapé */
+.rodape p {
+    color: #563879;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* ==================================================
+   10. RESPONSIVIDADE PARA CELULARES E TABLETS
+   ================================================== */
+
+/* Aplica estes ajustes em telas de até 700 pixels */
+@media (max-width: 700px) {
+
+    /* Reduz o espaço externo da página */
+    body {
+        padding: 12px 8px;
+    }
+
+    /* Empilha os elementos do cabeçalho */
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 18px;
+        gap: 15px;
+    }
+
+    /* Diminui a foto em telas menores */
+    .foto img {
+        width: 120px;
+        height: 120px;
+    }
+
+    /* Ajusta o tamanho do nome */
+    .informacoes h1 {
+        font-size: 27px;
+    }
+
+    /* Centraliza os contatos */
+    .contato {
+        align-items: center;
+    }
+
+    /* Esconde o detalhe decorativo para liberar espaço */
+    .ilustracao {
+        display: none;
+    }
+
+    /* Reduz o espaçamento das seções */
+    .secao {
+        padding: 22px 20px;
+    }
+
+    /* Ajusta os títulos */
+    .secao h2 {
+        font-size: 17px;
+    }
+
+    /* Coloca os conhecimentos em uma coluna */
+    .conhecimentos {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Troca a borda lateral por uma borda superior */
+    .descricao-tecnica {
+        border-left: none;
+        border-top: 3px solid #d9c5f2;
+        padding-left: 0;
+        padding-top: 15px;
+    }
+
+    /* Permite que o cartão de Excel se ajuste à tela */
+    .excel-card {
+        align-items: flex-start;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    /* Reduz o símbolo do Excel no celular */
+    .excel-icone {
+        width: 40px;
+        height: 40px;
+        font-size: 21px;
+    }
+
+    /* Ajusta o cartão do projeto */
+    .projeto {
+        padding: 17px;
+    }
+
+    /* Ajusta o título da seção final */
+    .contato-final h2 {
+        font-size: 21px;
+    }
+}
